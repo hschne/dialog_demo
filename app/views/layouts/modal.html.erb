@@ -1,0 +1,15 @@
+<%= turbo_frame_tag "modal" do %>
+  <section class="dialog-content">
+    <div class="dialog-header">
+      <div>
+        <h2><%= content_for(:dialog_title) %></h2>
+      </div>
+
+      <form method="dialog">
+        <button type="submit" class="button button--secondary">Close</button>
+      </form>
+    </div>
+
+    <%= yield %>
+  </section>
+<% end %>

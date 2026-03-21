@@ -1,0 +1,131 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #f6f7fb;
+  color: #1f2937;
+}
+
+.page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.eyebrow {
+  margin: 0 0 0.25rem;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #6b7280;
+}
+
+.todo-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.todo-card,
+.page-form {
+  background: white;
+  border: 1px solid #d1d5db;
+  border-radius: 0.75rem;
+  padding: 1rem;
+}
+
+.todo-actions,
+.actions {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+
+.field {
+  display: grid;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+}
+
+.field input,
+.field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.75rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 0.5rem;
+}
+
+.button {
+  display: inline-block;
+  border: 0;
+  border-radius: 0.5rem;
+  background: #2563eb;
+  color: white;
+  padding: 0.65rem 1rem;
+  text-decoration: none;
+  cursor: pointer;
+  font: inherit;
+}
+
+.button--secondary {
+  background: #e5e7eb;
+  color: #111827;
+}
+
+.button--danger {
+  background: #dc2626;
+}
+
+.notice {
+  background: #dcfce7;
+  border: 1px solid #86efac;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.errors {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #991b1b;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.modal {
+  border: 0;
+  border-radius: 0.9rem;
+  padding: 0;
+  width: min(42rem, calc(100vw - 2rem));
+  box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.35);
+}
+
+.modal::backdrop {
+  background: rgb(15 23 42 / 0.55);
+}
+
+.dialog-content {
+  padding: 1rem;
+  background: white;
+}
+
+.dialog-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.dialog-header h2 {
+  margin: 0;
+}

@@ -1,0 +1,33 @@
+<% content_for :title, "Todos" %>
+
+<% if notice.present? %>
+  <p class="notice"><%= notice %></p>
+<% end %>
+
+<div class="page-header">
+  <div>
+    <p class="eyebrow">Turbo dialog PoC</p>
+    <h1>Todos</h1>
+
+    <p>
+      Open forms in a native dialog via Turbo Frames, or visit routes directly
+      for full-page rendering.
+    </p>
+  </div>
+
+  <%= link_to "New todo", new_todo_path, class: "button", data: { turbo_frame: "modal" } %>
+</div>
+
+<div class="todo-list">
+  <% @todos.each do |todo| %>
+    <article class="todo-card">
+      <%= render todo %>
+
+      <div class="todo-actions">
+        <%= link_to "Show in dialog", todo, class: "button button--secondary", data: { turbo_frame: "modal" } %>
+        <%= link_to "Show page", todo, class: "button button--secondary" %>
+        <%= link_to "Edit in dialog", edit_todo_path(todo), class: "button", data: { turbo_frame: "modal" } %>
+      </div>
+    </article>
+  <% end %>
+</div>

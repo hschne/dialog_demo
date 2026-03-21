@@ -1,0 +1,30 @@
+<%= form_with(model: todo) do |form| %>
+  <% if todo.errors.any? %>
+    <div class="errors">
+      <h2>
+        <%= pluralize(todo.errors.count, "error") %> prohibited this todo from
+        being saved:
+      </h2>
+
+      <ul>
+        <% todo.errors.each do |error| %>
+          <li><%= error.full_message %></li>
+        <% end %>
+      </ul>
+    </div>
+  <% end %>
+
+  <div class="field">
+    <%= form.label :title %>
+    <%= form.text_field :title %>
+  </div>
+
+  <div class="field">
+    <%= form.label :description %>
+    <%= form.textarea :description, rows: 5 %>
+  </div>
+
+  <div class="actions">
+    <%= form.submit class: "button" %>
+  </div>
+<% end %>

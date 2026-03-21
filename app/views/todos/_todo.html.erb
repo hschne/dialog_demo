@@ -1,0 +1,11 @@
+<div id="<%= dom_id todo %>" class="todo-details">
+  <p>
+    <strong>Title:</strong>
+    <%= todo.title %>
+  </p>
+
+  <p>
+    <strong>Description:</strong>
+    <%= todo.description.presence || "—" %>
+  </p>
+</div>

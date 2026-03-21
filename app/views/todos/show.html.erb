@@ -1,0 +1,16 @@
+<% content_for :title, "Show in View" %>
+<% content_for :dialog_title, "Show in Modal" %>
+
+<% if notice.present? %>
+  <p class="notice"><%= notice %></p>
+<% end %>
+
+<article class="todo-card todo-card--show">
+  <%= render @todo %>
+</article>
+
+<div class="todo-actions">
+  <%= link_to "Edit in dialog", edit_todo_path(@todo), class: "button", data: { turbo_frame: "modal" } %>
+  <%= link_to "Back to todos", todos_path, class: "button button--secondary" %>
+  <%= button_to "Destroy this todo", @todo, method: :delete, class: "button button--danger" %>
+</div>
